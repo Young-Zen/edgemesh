@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-04-225413",
+  "generated_at": "2026-12-04T14:54:13.1214116Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-shu-kubeedge-bian-yuan-shu-ju-ping-mian-zu-jian",
+      "title": "项目概述：KubeEdge 边缘数据平面组件",
+      "file": "1-xiang-mu-gai-shu-kubeedge-bian-yuan-shu-ju-ping-mian-zu-jian.md",
+      "section": "快速上手",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-kai-shi-bu-shu-edgemesh-agent-helm-yu-shou-dong-an-zhuang",
+      "title": "快速开始：部署 edgemesh-agent（Helm 与手动安装）",
+      "file": "2-kuai-su-kai-shi-bu-shu-edgemesh-agent-helm-yu-shou-dong-an-zhuang.md",
+      "section": "快速上手",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-bian-yuan-kube-api-duan-dian-da-tong-yun-bian-yuan-shu-ju-tong-dao",
+      "title": "边缘 Kube-API 端点：打通云边元数据通道",
+      "file": "3-bian-yuan-kube-api-duan-dian-da-tong-yun-bian-yuan-shu-ju-tong-dao.md",
+      "section": "快速上手",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "4-gong-neng-yan-zheng-http-tcp-websocket-udp-deng-liu-liang-zhuan-fa-ce-shi-yong-li",
+      "title": "功能验证：HTTP/TCP/WebSocket/UDP 等流量转发测试用例",
+      "file": "4-gong-neng-yan-zheng-http-tcp-websocket-udp-deng-liu-liang-zhuan-fa-ce-shi-yong-li.md",
+      "section": "快速上手",
+      "level": "Beginner"
+    },
+    {
+      "slug": "5-zong-ti-jia-gou-agent-dan-dian-bu-shu-yu-ji-qing-liang-hua-de-she-ji-zhe-xue",
+      "title": "总体架构：Agent 单点部署与极轻量化的设计哲学",
+      "file": "5-zong-ti-jia-gou-agent-dan-dian-bu-shu-yu-ji-qing-liang-hua-de-she-ji-zhe-xue.md",
+      "section": "深入剖析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-liu-liang-dai-li-iptables-jie-chi-yu-yong-hu-tai-zhuan-fa-yin-qing-edgeproxy",
+      "title": "流量代理：iptables 劫持与用户态转发引擎（EdgeProxy）",
+      "file": "6-liu-liang-dai-li-iptables-jie-chi-yu-yong-hu-tai-zhuan-fa-yin-qing-edgeproxy.md",
+      "section": "深入剖析",
+      "group": "核心模块解析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "7-fu-wu-fa-xian-ji-yu-coredns-de-jie-dian-ji-nei-zhi-dns-fu-wu-qi",
+      "title": "服务发现：基于 CoreDNS 的节点级内置 DNS 服务器",
+      "file": "7-fu-wu-fa-xian-ji-yu-coredns-de-jie-dian-ji-nei-zhi-dns-fu-wu-qi.md",
+      "section": "深入剖析",
+      "group": "核心模块解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-fu-zai-jun-heng-ji-yu-istio-destinationrule-de-ce-lue-ti-xi-sui-ji-lun-xun-zhi-xing-ha-xi",
+      "title": "负载均衡：基于 Istio DestinationRule 的策略体系（随机、轮询、一致性哈希）",
+      "file": "8-fu-zai-jun-heng-ji-yu-istio-destinationrule-de-ce-lue-ti-xi-sui-ji-lun-xun-zhi-xing-ha-xi.md",
+      "section": "深入剖析",
+      "group": "核心模块解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "9-p2p-sui-dao-ji-yu-libp2p-de-kua-zi-wang-tong-xin-da-dong-zhong-ji-yu-mdns-dht-fa-xian",
+      "title": "P2P 隧道：基于 LibP2P 的跨子网通信（打洞、中继与 mDNS/DHT 发现）",
+      "file": "9-p2p-sui-dao-ji-yu-libp2p-de-kua-zi-wang-tong-xin-da-dong-zhong-ji-yu-mdns-dht-fa-xian.md",
+      "section": "深入剖析",
+      "group": "核心模块解析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "10-bian-yuan-wang-guan-nan-bei-xiang-liu-liang-jie-ru-yu-tls-zhong-jie-http-tcp-xie-yi-chu-li",
+      "title": "边缘网关：南北向流量接入与 TLS 终结（HTTP/TCP 协议处理）",
+      "file": "10-bian-yuan-wang-guan-nan-bei-xiang-liu-liang-jie-ru-yu-tls-zhong-jie-http-tcp-xie-yi-chu-li.md",
+      "section": "深入剖析",
+      "group": "核心模块解析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "11-bian-yuan-cni-tun-she-bei-feng-zhuang-yu-kua-zi-wang-pod-tong-xin",
+      "title": "边缘 CNI：TUN 设备封装与跨子网 Pod 通信",
+      "file": "11-bian-yuan-cni-tun-she-bei-feng-zhuang-yu-kua-zi-wang-pod-tong-xin.md",
+      "section": "深入剖析",
+      "group": "核心模块解析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-hun-he-dai-li-yu-kube-proxy-gong-cun-ji-fu-wu-guo-lu-ji-zhi",
+      "title": "混合代理：与 kube-proxy 共存及服务过滤机制",
+      "file": "12-hun-he-dai-li-yu-kube-proxy-gong-cun-ji-fu-wu-guo-lu-ji-zhi.md",
+      "section": "深入剖析",
+      "group": "运维与最佳实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "13-gao-ke-yong-te-xing-dong-tai-zhong-ji-lian-jie-yu-zhong-ji-jie-dian-zi-dong-qie-huan",
+      "title": "高可用特性：动态中继连接与中继节点自动切换",
+      "file": "13-gao-ke-yong-te-xing-dong-tai-zhong-ji-lian-jie-yu-zhong-ji-jie-dian-zi-dong-qie-huan.md",
+      "section": "深入剖析",
+      "group": "运维与最佳实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "14-an-quan-ji-zhi-psk-shen-fen-ren-zheng-yu-jia-mi-chuan-shu",
+      "title": "安全机制：PSK 身份认证与加密传输",
+      "file": "14-an-quan-ji-zhi-psk-shen-fen-ren-zheng-yu-jia-mi-chuan-shu.md",
+      "section": "深入剖析",
+      "group": "运维与最佳实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-ssh-dai-li-sui-dao-kua-jie-dian-yuan-cheng-deng-lu-yuan-li-yu-pei-zhi",
+      "title": "SSH 代理隧道：跨节点远程登录原理与配置",
+      "file": "15-ssh-dai-li-sui-dao-kua-jie-dian-yuan-cheng-deng-lu-yuan-li-yu-pei-zhi.md",
+      "section": "深入剖析",
+      "group": "运维与最佳实践",
+      "level": "Beginner"
+    },
+    {
+      "slug": "16-pei-zhi-xiang-can-kao-helm-can-shu-yu-configmap-wan-zheng-jie-xi",
+      "title": "配置项参考：Helm 参数与 ConfigMap 完整解析",
+      "file": "16-pei-zhi-xiang-can-kao-helm-can-shu-yu-configmap-wan-zheng-jie-xi.md",
+      "section": "深入剖析",
+      "group": "运维与最佳实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "17-pei-zhi-api-ding-yi-v1alpha1-lei-xing-ti-xi-yu-mo-kuai-hua-pei-zhi-she-ji",
+      "title": "配置 API 定义：v1alpha1 类型体系与模块化配置设计",
+      "file": "17-pei-zhi-api-ding-yi-v1alpha1-lei-xing-ti-xi-yu-mo-kuai-hua-pei-zhi-she-ji.md",
+      "section": "深入剖析",
+      "group": "开发者指南",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-gou-jian-yu-diao-shi-makefile-chang-yong-ming-ling-yu-jiao-cha-bian-yi",
+      "title": "构建与调试：Makefile 常用命令与交叉编译",
+      "file": "18-gou-jian-yu-diao-shi-makefile-chang-yong-ming-ling-yu-jiao-cha-bian-yi.md",
+      "section": "深入剖析",
+      "group": "开发者指南",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-duan-dao-duan-ce-shi-e2e-liu-liang-ce-shi-kuang-jia-yu-fu-zai-jun-heng-ya-ce",
+      "title": "端到端测试：e2e 流量测试框架与负载均衡压测",
+      "file": "19-duan-dao-duan-ce-shi-e2e-liu-liang-ce-shi-kuang-jia-yu-fu-zai-jun-heng-ya-ce.md",
+      "section": "深入剖析",
+      "group": "开发者指南",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-she-ji-ti-an-cni-gao-ke-yong-an-quan-yu-ke-guan-ce-xing-yan-jin-fang-an",
+      "title": "设计提案：CNI、高可用、安全与可观测性演进方案",
+      "file": "20-she-ji-ti-an-cni-gao-ke-yong-an-quan-yu-ke-guan-ce-xing-yan-jin-fang-an.md",
+      "section": "深入剖析",
+      "group": "开发者指南",
+      "level": "Advanced"
+    },
+    {
+      "slug": "21-gong-xian-zhi-nan-dai-ma-gui-fan-yu-ti-jiao-liu-cheng",
+      "title": "贡献指南：代码规范与提交流程",
+      "file": "21-gong-xian-zhi-nan-dai-ma-gui-fan-yu-ti-jiao-liu-cheng.md",
+      "section": "深入剖析",
+      "group": "开发者指南",
+      "level": "Beginner"
+    }
+  ]
+}
